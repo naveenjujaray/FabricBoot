@@ -1,0 +1,7 @@
+DD_INSERT (0) for insert
+
+DD_UPDATE (1) for update
+
+DD_DELETE (2) for delete
+
+DD_REJECT (3) for reject
